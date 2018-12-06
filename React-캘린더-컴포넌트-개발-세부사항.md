@@ -13,3 +13,14 @@
 
 ​![](https://github.com/D2CampusFest/6th/blob/master/cal1.png)<br/>
 
+### [선택사항]
+
+- css 커스터마이징 지원
+
+- 그 외 캘린더 라이브러리에 추가하고 싶은기능들
+
+
+
+### [참고]
+
+- 네이버 항공권, 호텔 캘린더
