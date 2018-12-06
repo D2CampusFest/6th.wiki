@@ -6,12 +6,12 @@
 ​
 
 2. 날짜 멀티 선택 기능 제공 (2개 이상 선택)<br/>
-![](https://github.com/D2CampusFest/6th/blob/master/cal1.png)<br/>
+![](https://github.com/D2CampusFest/6th/blob/master/cal2.png)<br/>
 ​
 
 3. 날짜별 텍스트 커스터마이징 지원<br/>
 
-​![](https://github.com/D2CampusFest/6th/blob/master/cal1.png)<br/>
+​![](https://github.com/D2CampusFest/6th/blob/master/cal3.png)<br/>
 
 ### [선택사항]
 
